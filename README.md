@@ -17,6 +17,18 @@ I am an AI and Full-Stack Web Developer with a strong focus on building practica
 
 
 
+<h2 align="center">Contribution Activity</h2>
+
+<p align="center">
+  <img
+    src="./github-metrics.svg"
+    width="100%"
+    alt="GitHub Contribution Activity"
+  />
+</p>
+
+
+
 
 <h1 align="center" padding-top="20">Tech Stack</h1>
 
