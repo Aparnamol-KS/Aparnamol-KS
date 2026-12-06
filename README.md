@@ -78,10 +78,8 @@ I'm always looking to learn, experiment, build meaningful projects, and grow as 
 
 
 
-<!-- Featured Research -->
-<h2 align="center">Research & Open-Source Contributions</h2>
-
-<table align="center">
+<h1 align="center" >Research & Open-Source Contributions</h1>
+<table align="center" >
   <tr>
     <td align="center">
       <img
