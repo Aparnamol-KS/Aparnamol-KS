@@ -74,6 +74,57 @@ I'm always looking to learn, experiment, build meaningful projects, and grow as 
 
 
 
+
+
+
+
+<!-- Featured Research -->
+<h2 align="center">Research & Open-Source Contributions</h2>
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <img
+        src="https://img.shields.io/badge/IEEE-PUBLISHED%20PAPER-00629B?style=for-the-badge&logo=ieee&logoColor=white"
+        alt="IEEE Published Paper"
+      />
+      <h2>A Multimodal Deep Learning Pipeline for Anime Video Content Moderation</h2>
+      <p>
+        A multimodal video moderation framework combining visual violence
+        detection, semantic temporal filtering, audio toxicity analysis,
+        and retrieval-augmented policy reasoning.
+      </p>
+      <a href="https://ieeexplore.ieee.org/document/11722670">
+        <img
+          src="https://img.shields.io/badge/READ%20IEEE%20PAPER-1565C0?style=for-the-badge&logo=readthedocs&logoColor=white"
+          alt="Read IEEE Paper"
+        />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h3>Anime Violence Detection Dataset</h3>
+      <p>
+        Custom dataset containing <b>8,401 annotated frames</b>,
+        including violent and non-violent samples, used in the research.
+      </p>
+      <a href="https://www.kaggle.com/datasets/aparnamolks/anime-violence-detection-dataset">
+        <img
+          src="https://img.shields.io/badge/EXPLORE%20KAGGLE%20DATASET-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"
+          alt="Explore Kaggle Dataset"
+        />
+      </a>
+    </td>
+  </tr>
+</table>
+
+
+
+
+
+
+
 <div align="center" style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
 
 
@@ -99,24 +150,24 @@ I'm always looking to learn, experiment, build meaningful projects, and grow as 
   <img src="https://github-readme-stats-six-seven.vercel.app/api/streak?user=S4IL21&theme=transparent&ring=00bfff&fire=00bfff&currStreakLabel=00bfff" alt="GitHub Streak" height="200px"/>
 </div>
 
-
+<!--
 <h1 align="center">GitHub Trophies</h1>
 <p align="center">
   <img 
     src="https://ghproxy.com/https://github-profile-trophy.vercel.app/?username=Aparnamol-KS&theme=tokyonight&no-frame=true&column=7&margin-w=10&no-bg=true&cache_seconds=86400"
   />
 </p>
+-->
 
 
-
-
+<!--
 <h1 align="center">Top Contributed Repo</h1>
 
 <p align="center">
   <img src="https://github-contributor-stats.vercel.app/api?username=Aparnamol-KS&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="GitHub Trophies" />
 </p>
 
-
+-->
 <h1 align="center">Profile Summary</h1>
 
 <p align="center">
