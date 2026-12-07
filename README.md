@@ -78,7 +78,6 @@ I'm always looking to learn, experiment, build meaningful projects, and grow as 
 
 
 
-<h1 align="center" >Research & Open-Source Contributions</h1>
 <table align="center" >
   <tr>
     <td align="center">
@@ -166,7 +165,6 @@ I'm always looking to learn, experiment, build meaningful projects, and grow as 
 </p>
 
 -->
-<h1 align="center">Profile Summary</h1>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aparnamol-KS&theme=tokyonight" alt="Profile Summary" />
@@ -174,7 +172,6 @@ I'm always looking to learn, experiment, build meaningful projects, and grow as 
 
 
 
-<h1 align="center">Dev Quote</h1>
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
