@@ -147,6 +147,16 @@ I'm always looking to learn, experiment, build meaningful projects, and grow as 
   <img src="https://github-readme-stats-six-seven.vercel.app/api/streak?user=S4IL21&theme=transparent&ring=00bfff&fire=00bfff&currStreakLabel=00bfff" alt="GitHub Streak" height="200px"/>
 </div>
 
+
+<div align="center">
+<a href="https://gitscore.live/Aparnamol-KS">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/Aparnamol-KS?style=card&theme=dark" />
+    <img src="https://gitscore.live/api/badge/Aparnamol-KS?style=card" alt="GitScore for Aparnamol-KS" />
+  </picture>
+</a>
+</div>
+
 <!--
 <h1 align="center">GitHub Trophies</h1>
 <p align="center">
